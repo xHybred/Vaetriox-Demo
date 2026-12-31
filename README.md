@@ -6,7 +6,7 @@ Walk around the Sponza courtyard and try out what the Vaetriox engine can do: ra
 
 ## Download
 
-Get the setup or the portable zip from the [latest release](../../releases/latest). You need Windows 10 or 11 and a graphics card with Vulkan. The ray traced options need one with ray tracing.
+Get the setup from the [latest release](../../releases/latest). You need Windows 10 or 11 and a graphics card with Vulkan. The ray traced options need one with ray tracing.
 
 ## Controls
 
