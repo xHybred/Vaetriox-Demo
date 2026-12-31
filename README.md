@@ -2,7 +2,7 @@
 
 Walk around the Sponza courtyard and try out what the Vaetriox engine can do: ray traced lighting, upscaling, frame generation, SpaceWarp, anti-aliasing and CRT-style motion clarity.
 
-![Sponza](screenshot.jpg)
+![Sponza](screenshot.png)
 
 ## Download
 
