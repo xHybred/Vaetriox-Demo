@@ -1,6 +1,6 @@
 # Vaetriox Demo
 
-Walk around the Sponza courtyard and try out what the Vaetriox engine can do: ray traced lighting, upscaling, frame generation, SpaceWarp, anti-aliasing and CRT-style motion clarity.
+Demo testing some of the features of the Vaetriox engine can do: SpaceWarp, CRTS, VSSR, BFI, CRT Beam Shader, DDGI, & more.
 
 ![Sponza](screenshot.png)
 
@@ -16,6 +16,10 @@ Esc opens the settings, F1 has even more of them. Move with WASD and the mouse, 
 
 - Windows can warn about an unknown publisher the first time.
 - Reflections and Depth of Field are turned off for now.
+
+## DISCLAIMER
+
+This demo is being released before the engine has - it is very early access. Some features in the demo build like most of the global illumination options (ray-tracing & others) are prototypes I am still implementing & tuning. I have left the prototypes in however so I don't need to maintain multiple builds
 
 ## Credits
 
