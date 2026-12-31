@@ -2,6 +2,14 @@
 
 Demo testing some of the features of the Vaetriox engine can do: SpaceWarp, CRTS, VSSR, BFI, CRT Beam Shader, DDGI, & more.
 
+Everything I make is free. If you liked this demo, you can say thanks with a donation on [Ko-fi](https://ko-fi.com/hybred) or [Patreon](https://www.patreon.com/c/Hybred). It goes toward the hardware, tools & games I test with.
+
+<p>
+  <a href="https://ko-fi.com/hybred"><img src="docs/images/donate-kofi.png" alt="Donate $5 on Ko-fi" height="44"></a>
+  &nbsp;
+  <a href="https://www.patreon.com/c/Hybred"><img src="docs/images/donate-patreon.png" alt="Support on Patreon" height="44"></a>
+</p>
+
 ![Sponza](screenshot.png)
 
 ## Download
